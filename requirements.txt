@@ -1,0 +1,48 @@
+# AI文本分类系统依赖包
+# 这个文件列出了项目所需的所有Python包，用于环境配置
+
+# 数据处理和科学计算核心包
+numpy>=1.21.0                    # 数值计算库，提供高性能的多维数组操作
+pandas>=1.3.0                    # 数据分析库，提供DataFrame数据结构
+scipy>=1.7.0                     # 科学计算库，提供统计、优化等算法
+
+# 机器学习和深度学习框架
+scikit-learn>=1.0.0              # 机器学习库，包含分类、回归、聚类等算法
+torch>=1.9.0                     # PyTorch深度学习框架
+transformers>=4.12.0             # Hugging Face的预训练模型库，用于BERT等模型
+tokenizers>=0.10.3               # 快速分词器，用于文本预处理
+
+# 自然语言处理相关
+nltk>=3.6.0                      # 自然语言处理工具包，用于文本处理
+jieba>=0.42.1                    # 中文分词库，用于中文文本处理
+
+# Web框架和API
+fastapi>=0.68.0                  # 现代高性能Web框架，用于构建API接口
+uvicorn>=0.15.0                  # ASGI服务器，用于运行FastAPI应用
+pydantic>=1.8.0                  # 数据验证库，用于API请求/响应模型
+
+# 数据可视化和绘图
+matplotlib>=3.4.0                # 绘图库，用于数据可视化
+seaborn>=0.11.0                  # 基于matplotlib的高级绘图库
+plotly>=5.3.0                    # 交互式绘图库
+
+# 测试框架
+pytest>=6.2.0                    # Python测试框架
+pytest-cov>=2.12.0               # 测试覆盖率工具
+
+# 配置和工具
+python-dotenv>=0.19.0            # 环境变量管理，用于配置文件
+configparser>=5.0.0              # 配置文件解析器
+
+# 开发和调试工具
+ipython>=7.27.0                  # 增强的Python交互式shell
+jupyter>=1.0.0                   # Jupyter Notebook支持
+
+# 其他工具
+requests>=2.26.0                 # HTTP请求库，用于API调用
+joblib>=1.0.0                    # 轻量级流水线工具，用于模型保存加载
+tqdm>=4.62.0                     # 进度条库，用于训练过程可视化
+
+# 可选：用于生产部署
+gunicorn>=20.1.0                 # WSGI服务器，用于生产环境部署
+docker>=5.0.0                    # Docker客户端，用于容器化部署
